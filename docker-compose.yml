@@ -1,0 +1,8 @@
+services:
+  netcheck:
+    build: .
+    image: simple-vuln-ctf:latest
+    container_name: simple-vuln-ctf
+    ports:
+      - "127.0.0.1:8080:5000"
+    restart: unless-stopped
